@@ -1,1 +1,1 @@
-"console.log('hello cursor');" 
+console.log('hello cursor');
